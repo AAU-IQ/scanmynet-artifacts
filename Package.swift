@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ScanMyNetCore",
-            url: "https://github.com/AAU-IQ/scanmynet-artifacts/releases/download/v0.4.0/ScanMyNetCore-0.4.0.xcframework.zip",
-            checksum: "ae0c55b653eee22f2abd09bf04559ccf308cf497fc28bfa261a748acf4b1718d"
+            url: "https://github.com/AAU-IQ/scanmynet-artifacts/releases/download/v0.4.1/ScanMyNetCore-0.4.1.xcframework.zip",
+            checksum: "76dbe4d530e4c0f4e8efc0221f86de24972fa346f3025d6767a84bcf6281bf55"
         ),
     ]
 )
